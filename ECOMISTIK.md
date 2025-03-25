@@ -1,0 +1,1 @@
+![Prototipo de baja fidelidad](ca9b9968dae20c0f4781d85687cf3584)
